@@ -1,0 +1,3 @@
+# Los datos deben conservarse byte a byte: nada de conversión de finales de
+# línea ni de codificación.
+* -text
